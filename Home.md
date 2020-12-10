@@ -4,4 +4,4 @@ You can look at the following pages for help.
 
 [Installation Issues](https://github.com/naoufu/khepri.discord/wiki/Configuration#configuration)
 
-[Congfiguration](https://github.com/naoufu/khepri.discord/wiki/Configuration#configuration)
+[Configuration](https://github.com/naoufu/khepri.discord/wiki/Configuration#configuration)

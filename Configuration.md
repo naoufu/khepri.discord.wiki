@@ -21,7 +21,7 @@ Field | What it is | example
 CHATTER_PREFIX = ['**REPLACEME**'] | the word or words, the bot will respond to | CHATTER_PREFIX = **['mana']**
 || The bot will respond because of the word MANA
 DISCORD_AUTO_TALK = ['**REPLACEME**']|Talk normally to the bot like you're conversing, without any prefix or ping. |DISCORD_AUTO_TALK = **['Mana-free-talk']**
-|you can add multiple auto talk channels with a comma.|DISCORD_AUTO_TALK = **['Mana-free-talk', 'discord-bot-talk']**
+||you can add multiple auto talk channels with a comma.|DISCORD_AUTO_TALK = **['Mana-free-talk', 'discord-bot-talk']**
 
 
 ##### ALWAYS LEARN
@@ -29,11 +29,11 @@ Field | What it is | Example
 ------------ | ------------- | -------------
 **BOOLEANS**|
 DISCORD_LEARN_FROM_ALL = False|Learn from all servers and channels| By default  this is False. Change to 'True' if you want to enable it.
-|If you have a large server, it will learn from bot channels too, if you enable this be sure to disable the bot from reading the channel.|
+||If you have a large server, it will learn from bot channels too, if you enable this be sure to disable the bot from reading the channel.|
 DISCORD_LEARN_FROM_DIRECT_MESSAGE = False|Learn from direct messages, with some exceptions|By default  this is False. Change to 'True' if you want to enable it.
 **STRING**|
 DISCORD_LEARN_CHANNEL = ['**REPLACEME**'] | The bot will learn from the messages in the channel |DISCORD_LEARN_CHANNEL = **['Mana-free-talk', 'discord-bot-talk']**
-|I will be careful in enabling this, as will learn from everything, even slurs.|
+||I will be careful in enabling this, as will learn from everything, even slurs.|
 DISCORD_LEARN_FROM_USER = ['**REPLACEME**']|Always learn from a specific user no matter what other flags are set. This should be set to a string containing a username like "SomeGuy#1234"|DISCORD_LEARN_FROM_USER = ['**NAOUF#0000**']
 
 ##### EXCEPTIONS
@@ -54,7 +54,7 @@ TALKING_TO = ['Responding to ',
               'Will dominate the world with ',
               'Plotting schemes with ']
 ```
-##### Housekeeping
+#### HOUSEKEEPING
 Field | What it is
 ------------ | -------------
 DISCORD_REMOVE_URL = True | This removes any URL's within the messages
